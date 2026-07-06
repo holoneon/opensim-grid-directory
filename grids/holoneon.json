@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "holoneon",
+  "name": "Holoneon",
+  "login_uri": "http://hg.holoneon.com/",
+  "website": "https://holoneon.com",
+  "contact": "fiona@pobox.holoneon.com",
+  "hypergrid": true,
+  "languages": ["en"],
+  "description": "OpenSimulator grid with hosted regions and community events.",
+  "status_uri": "https://holoneon.com/status",
+  "search_uri": "https://holoneon.com/p-search.php",
+  "map_uri": "https://holoneon.com/directory",
+  "profiles_uri": "https://holoneon.com/profiles",
+  "aup_uri" : "https://holoneon.com/aup",
+  "logo": "https://cdn.holoneon.com/ups/holoneon-logo-blnk.png",
+  "register_uri": "https://holoneon.com/auth",
+  "support_uri": "https://holoneon.com/contact",
+  "economy": "Gloebits"
+}
+
