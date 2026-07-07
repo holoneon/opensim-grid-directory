@@ -1,0 +1,18 @@
+{
+  "id": "neverworldgrid",
+  "name": "Neverworld Grid",
+  "login_uri": "http://hg.neverworldgrid.com:8002/",
+  "website": "https://www.neverworldgrid.com",
+  "contact": "https://neverworldgrid.com/support-options/",
+  "hypergrid": true,
+  "languages": [
+    "en"
+  ],
+  "description": "Neverworld Grid (NWG) is a long-running OpenSimulator hypergrid-enabled virtual world with 450+ regions, a resident marketplace, and an active community.",
+  "search_uri": "https://neverworldgrid.com/search/",
+  "map_uri": "https://neverworldgrid.com/neverworld-grid-map/",
+  "register_uri": "https://neverworldgrid.com/wp-login.php?action=register",
+  "support_uri": "https://neverworldgrid.com/support-options/",
+  "logo": "https://neverworldgrid.com/wp-content/uploads/2024/08/cropped-NWG-Simple2.jpg",
+  "economy": "Gloebits"
+}
